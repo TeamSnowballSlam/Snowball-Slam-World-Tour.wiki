@@ -11,8 +11,6 @@
 
 </details>
 
-<details closed>
-
 ## Patches
 </details>
 
