@@ -27,4 +27,3 @@
 * [Code Review Template](Code-Review-Template)
 * [Patch Notes Template](Patch-notes-template)
 * [Sprint Planning Template](Sprint-planning-template)
-* [Development Workflow](Development-Workflow)
