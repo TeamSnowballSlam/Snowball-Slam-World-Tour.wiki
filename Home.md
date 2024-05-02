@@ -6,7 +6,7 @@
 <details closed>
 <summary> v1.0.0 </summary>
 
-* TBD
+* [Release](https://github.com/TeamSnowballSlam/Snowball-Slam-World-Tour/releases/tag/v1.0.0)
 
 </details>
 
