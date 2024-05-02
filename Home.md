@@ -1,16 +1,5 @@
 # Snowball Slam: World Tour Wiki Index
 
-## Planning, Reviews, and Retrospectives
-
-* (TBD)
-
-<details closed>
-<summary> Sprint 1 </summary>
-
-* TBD
-
-</details>
-
 ## Patches
 </details>
 
